@@ -1,16 +1,35 @@
-# Hi, I'm Ab Reaz Hossen 👋
+# Hi there, I'm Ab Reaz Hossen. 👋
 
-Product Designer crafting intuitive web and mobile experiences.
+**Product Designer** · Designing intuitive web and mobile products from Bangladesh.
 
-## Experience
+---
 
-**Product Designer — Softvence Agency**  
-25 Nov 2024 – 5 Nov 2026
+### 🙋 About Me
 
-## What I do
+I'm a **Product Designer** focused on clean, user-friendly web and mobile experiences. I turn product ideas into clear user flows, polished interfaces and practical design systems in Figma.
 
-UI/UX design • Product design • Web & mobile interfaces • Design systems • Prototyping
+---
 
-## Tools
+### 💼 Work Experience
 
-Figma • FigJam • GitHub
+#### **Product Designer** · Softvence Agency *(25 Nov 2024 — 5 Nov 2026)*
+
+- Designed web and mobile product interfaces
+- Built UI systems and interactive prototypes in Figma
+- Worked on user flows, layouts and design handoff
+
+---
+
+### 🎨 Skills & Workflow
+
+**Design:** UI/UX Design · Product Design · Web & Mobile Interfaces · Design Systems · Prototyping
+
+**Workflow:** Research → User Flow → Wireframe → UI Design → Prototype → Handoff
+
+**Tools:** Figma · FigJam · GitHub
+
+---
+
+### 🌱 Currently
+
+Learning Git & GitHub and building my design portfolio in public.
