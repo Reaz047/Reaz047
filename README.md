@@ -1,16 +1,16 @@
-## Hi there 👋
+# Hi, I'm Ab Reaz Hossen 👋
 
-<!--
-**Reaz047/Reaz047** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Product Designer crafting intuitive web and mobile experiences.
 
-Here are some ideas to get you started:
+## Experience
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+**Product Designer — Softvence Agency**  
+25 Nov 2024 – 5 Nov 2026
+
+## What I do
+
+UI/UX design • Product design • Web & mobile interfaces • Design systems • Prototyping
+
+## Tools
+
+Figma • FigJam • GitHub
